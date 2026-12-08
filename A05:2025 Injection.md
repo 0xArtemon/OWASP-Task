@@ -125,7 +125,7 @@ SELECT * FROM employees WHERE last_name = '1' AND auth_tan = '1' OR '1'='1'; UPD
 
 У результаті таблиця `access_log` видаляється повністю, що унеможливлює доступ до збережених у ній логів і демонструє порушення доступності даних (Availability).
 
-<img width="1229" height="444" alt="image" src="https://github.com/user-attachments/assets/90e9d75f-9f68-40f0-be0f-666bbeee6206" />
+<img width="1232" height="515" alt="image" src="https://github.com/user-attachments/assets/99c984b4-7500-45b7-a603-6740ff987100" />
 
 ---
 
